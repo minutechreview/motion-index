@@ -70,7 +70,7 @@
  "tiny-diorama": "2026-11-14",
  "neon-sign": "2026-11-14",
  "blueprint-build": "2026-11-14",
- "paper-popup": "2026-11-14",
+ "paper-popup": "2026-12-06",
  "spotlight-stage": "2026-11-14",
  "exploded-view": "2026-11-14",
  "marble-run": "2026-11-14",
@@ -81,5 +81,6 @@
  "circuit-city": "2026-11-14",
  "glass-light": "2026-11-14",
  "moving-explainer": "2026-11-26",
- "ascii-bloom": "2026-11-27"
+ "ascii-bloom": "2026-11-27",
+ "papercraft": "2026-12-06"
 }

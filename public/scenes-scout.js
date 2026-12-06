@@ -67,6 +67,13 @@ const bloomStem = Array.from({ length: 6 }, (_, k) => `<i class="ab-st" style="-
 const asciiBloom = `<div class="ab-stage"><div class="ab-flower">${bloomStem}<i class="ab-core" style="--a:0deg;transform:translateZ(6cqmin) var(--face)">@</i>${bloomPetals}</div></div>
 <small class="ab-cap">BLOOM → TURN → BLOW AWAY</small>`;
 
+// Paper pop-up story (from xikhar/papercraft): cut-paper layers with fibre grain fold up out of a book while the camera
+// drifts through them; paper figures pop up last. Each layer is a flat card hinged at its base and tilted back in z.
+const paperLayers = ['sky', 'hills', 'rock', 'mid', 'front'].map((name, k) => `<i class="pp-l pp-${name}" style="--k:${k}"></i>`).join('');
+const paperPopup = `<div class="pp-cam"><div class="pp-book"><b class="pp-page"></b><b class="pp-page pp-r"></b>${paperLayers}
+<i class="pp-sun"></i><i class="pp-fig" style="--x:30%;--k:5"></i><i class="pp-fig" style="--x:39%;--k:6"></i></div></div>
+<small class="pp-cap">FOLD OPEN → TELL THE STORY</small>`;
+
 export const scoutShapes = {
   'rpg-dialog': rpgDialog,
   'day-night': dayNight,
@@ -76,4 +83,5 @@ export const scoutShapes = {
   'splash-motion': splashMotion,
   'moving-explainer': movingExplainer,
   'ascii-bloom': asciiBloom,
+  papercraft: paperPopup,
 };

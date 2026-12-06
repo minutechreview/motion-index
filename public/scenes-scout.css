@@ -1,5 +1,5 @@
 /* Motion for the scout-picked styles (scenes-scout.js). Sizes use container units so the cards scale. */
-.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom{container-type:size;overflow:hidden}
+.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft{container-type:size;overflow:hidden}
 
 /* RPG dialogue box */
 .scene-rpg-dialog{background:#7ec8f0;image-rendering:pixelated}
@@ -174,6 +174,29 @@
  90%{scale:.7;opacity:0;translate:26cqmin -14cqmin 18cqmin}100%{scale:0;opacity:0;translate:0 0}}
 @keyframes u-ab-stem{0%,8%{opacity:0}18%,66%{opacity:1}84%,100%{opacity:0}}
 
+/* Paper pop-up story: 9 s loop. Layers hinge up from the book spine (rotateX from flat to upright), staggered back to front,
+   while --pp-cam drifts. Base styles = everything folded up (reduced motion). Fibre grain is a data-URI turbulence overlay. */
+.scene-papercraft{background:linear-gradient(#f6d9a8,#e9b27a 70%);--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9 .08' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .22 0 0 0 0 .1 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E")}
+.pp-cam{position:absolute;inset:0;perspective:130cqmin;perspective-origin:50% 30%}
+.pp-book{position:absolute;left:8%;right:8%;top:14%;bottom:20%;transform-style:preserve-3d;transform:rotateX(14deg) rotateY(-8deg);animation:u-pp-cam 9s ease-in-out infinite}
+.pp-page{position:absolute;left:0;right:50%;bottom:-8%;height:20%;background:#fbf1dc;transform-origin:100% 0;transform:rotateX(80deg) rotateY(-4deg);box-shadow:0 .6cqmin 1.2cqmin rgb(90 50 20 / .35)}
+.pp-page.pp-r{left:50%;right:0;transform-origin:0 0;transform:rotateX(80deg) rotateY(4deg);background:#f4e6c8}
+.pp-l,.pp-sun,.pp-fig{position:absolute;left:0;right:0;bottom:0;transform-origin:50% 100%;transform:translateZ(calc(var(--k) * 5cqmin)) rotateX(0deg);
+ animation:u-pp-fold 9s cubic-bezier(.3,1.4,.5,1) infinite backwards;animation-delay:calc(var(--k) * .22s)}
+.pp-l::after{content:"";position:absolute;inset:0;background:var(--grain);mix-blend-mode:multiply;clip-path:inherit;opacity:.4}
+.pp-sky{height:100%;background:#f9e6bd;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.pp-hills{height:46%;background:#cfae7b;clip-path:polygon(0 60%,18% 30%,40% 55%,62% 22%,82% 48%,100% 30%,100% 100%,0 100%)}
+.pp-rock{height:82%;left:24%;right:24%;background:#c4623b;clip-path:polygon(0 100%,6% 46%,14% 26%,22% 20%,78% 20%,86% 26%,94% 46%,100% 100%)}
+.pp-rock::before{content:"";position:absolute;left:30%;right:30%;top:20%;height:4cqmin;background:#7d8f5e;box-shadow:inset 0 -.8cqmin 0 rgb(0 0 0 / .12)}
+.pp-mid{height:30%;background:#8e9d68;clip-path:polygon(0 50%,22% 22%,46% 44%,70% 16%,100% 46%,100% 100%,0 100%)}
+.pp-front{height:17%;background:#6c7d4d;clip-path:polygon(0 40%,30% 10%,58% 38%,84% 8%,100% 30%,100% 100%,0 100%)}
+.pp-sun{left:auto;right:12%;bottom:62%;width:12cqmin;height:12cqmin;border-radius:50%;background:#fff3c9;box-shadow:0 0 4cqmin 1cqmin rgb(255 230 150 / .8);--k:1}
+.pp-fig{left:var(--x);right:auto;bottom:6%;width:3.4cqmin;height:8cqmin;background:#3d2a1e;clip-path:polygon(50% 0,80% 14%,50% 30%,100% 100%,0 100%,50% 30%,20% 14%);animation-name:u-pp-pop;animation-fill-mode:backwards;animation-delay:calc(var(--k) * .22s)}
+.pp-cap{position:absolute;left:0;right:0;bottom:4%;text-align:center;font:700 1.8cqw/1 ui-monospace,Menlo,monospace;letter-spacing:.2em;color:#5a2f15}
+@keyframes u-pp-fold{0%,4%{transform:translateZ(calc(var(--k) * 5cqmin)) rotateX(-88deg)}22%,86%{transform:translateZ(calc(var(--k) * 5cqmin)) rotateX(0deg)}96%,100%{transform:translateZ(calc(var(--k) * 5cqmin)) rotateX(-88deg)}}
+@keyframes u-pp-pop{0%,22%{transform:translateZ(calc(var(--k) * 5cqmin)) scaleY(0)}34%{transform:translateZ(calc(var(--k) * 5cqmin)) scaleY(1.15)}40%,86%{transform:translateZ(calc(var(--k) * 5cqmin)) scaleY(1)}96%,100%{transform:translateZ(calc(var(--k) * 5cqmin)) scaleY(0)}}
+@keyframes u-pp-cam{0%,100%{transform:rotateX(16deg) rotateY(-10deg) translateZ(0)}50%{transform:rotateX(10deg) rotateY(9deg) translateZ(8cqmin)}}
+
 @media (prefers-reduced-motion:reduce){
-  :is(.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom) *,:is(.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom) *::after{animation:none!important}
+  :is(.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft) *,:is(.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft) *::after{animation:none!important}
 }

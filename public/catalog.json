@@ -139,6 +139,15 @@
       "authorUrl": "https://github.com/edwardjones7"
     },
     {
+      "id": "xikharpapercraft",
+      "author": "Shikhar (@xikhar)",
+      "name": "Shikhar · papercraft",
+      "project": "papercraft",
+      "description": "An MIT-licensed three.js agent skill that builds games, scenes and animations in a handcrafted pop-up papercraft style: fibre-grain cut-paper layers that fold up out of the page.",
+      "url": "https://github.com/xikhar/papercraft",
+      "authorUrl": "https://github.com/xikhar"
+    },
+    {
       "id": "livingascii",
       "author": "yusen-dev",
       "name": "yusen-dev · living-ascii",
@@ -1677,7 +1686,7 @@
     {
       "id": "paper-popup",
       "index": 72,
-      "added": "2026-11-14",
+      "added": "2026-12-06",
       "title": "Pop-up book spread",
       "category": "3D",
       "description": "Die-cut card scenes that stand up from an open book and fold away on the page turn.",
@@ -1945,6 +1954,27 @@
         "authorUrl": "https://github.com/edwardjones7"
       },
       "prompt": "Create an original motion-graphics piece inspired by “3D ASCII bloom” for [YOUR TOPIC OR BRAND].\n\nVisual direction: A single subject (a flower, butterfly or jellyfish) modelled in 3D and drawn only in monospace glyphs, dense characters like @ % # for the near and bright parts and light ones like : . for the far and dim parts, glowing pink and gold on a near-black ground.\nMotion: Build the shape ring by ring from the centre with a small overshoot while the whole thing turns slowly in 3D so the characters shade as it rotates; hold, then let a gust carry every glyph off sideways in a drifting stream and grow it back to loop.\nBest suited to: Openers, music visuals, quotes, intros and calm loops for tech or nature.\n\nReference credit: Edward Jones · ascii-art\nOriginal reference: https://github.com/edwardjones7/ascii-art\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "papercraft",
+      "index": 84,
+      "added": "2026-12-06",
+      "title": "Paper pop-up story",
+      "category": "3D",
+      "description": "A narrated history told as a paper pop-up diorama that folds up out of a book.",
+      "look": "Cut-paper layers with visible fibre grain in warm cream, terracotta and sage, folding up out of an open book or the ground: a flat-topped rock fortress, rolling hills, a low sun disc and tiny paper figures, soft contact shadows under every layer and warm golden light.",
+      "motion": "Fold the layers up one by one from back to front with a small overshoot, then glide the camera slowly through the scene so the layers slide past each other in parallax; paper figures pop up last and a short caption lands per beat, in time with the narration.",
+      "use": "Narrated history and place stories, explainers and reels about a landmark, person or event",
+      "source": {
+        "id": "xikharpapercraft",
+        "author": "Shikhar (@xikhar)",
+        "name": "Shikhar · papercraft",
+        "project": "papercraft",
+        "description": "An MIT-licensed three.js agent skill that builds games, scenes and animations in a handcrafted pop-up papercraft style: fibre-grain cut-paper layers that fold up out of the page.",
+        "url": "https://github.com/xikhar/papercraft",
+        "authorUrl": "https://github.com/xikhar"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Paper pop-up story” for [YOUR TOPIC OR BRAND].\n\nVisual direction: Cut-paper layers with visible fibre grain in warm cream, terracotta and sage, folding up out of an open book or the ground: a flat-topped rock fortress, rolling hills, a low sun disc and tiny paper figures, soft contact shadows under every layer and warm golden light.\nMotion: Fold the layers up one by one from back to front with a small overshoot, then glide the camera slowly through the scene so the layers slide past each other in parallax; paper figures pop up last and a short caption lands per beat, in time with the narration.\nBest suited to: Narrated history and place stories, explainers and reels about a landmark, person or event.\n\nReference credit: Shikhar · papercraft\nOriginal reference: https://github.com/xikhar/papercraft\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Build it as a deterministic three.js scene: real geometry, lights and a camera, no pre-rendered images or downloaded models, every frame driven by one seekable time value. Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
     }
   ]
 }
