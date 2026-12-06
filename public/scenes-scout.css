@@ -1,5 +1,5 @@
 /* Motion for the scout-picked styles (scenes-scout.js). Sizes use container units so the cards scale. */
-.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft,.scene-pixelcore{container-type:size;overflow:hidden}
+.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft,.scene-pixelcore,.scene-sprite-stacking{container-type:size;overflow:hidden}
 
 /* RPG dialogue box */
 .scene-rpg-dialog{background:#7ec8f0;image-rendering:pixelated}
@@ -222,6 +222,11 @@
 @keyframes u-px-pool{0%,100%{opacity:1}50%{opacity:.7}}
 @keyframes u-px-rain{from{translate:0 0}to{translate:calc(var(--p) * -1) 112cqh}}
 
+/* Sprite stacking: the canvas is drawn by sprite-stack.js; the floor is a dark checker with a warm ring. */
+.scene-sprite-stacking{background:linear-gradient(45deg,#1b1a26 25%,transparent 25% 75%,#1b1a26 75%) 0 0/8cqw 8cqw,linear-gradient(45deg,#1b1a26 25%,transparent 25% 75%,#1b1a26 75%) 4cqw 4cqw/8cqw 8cqw,#14131c}
+.ss-cv{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+.ss-cap{position:absolute;left:0;right:0;bottom:3%;text-align:center;font:700 1.7cqw/1 ui-monospace,Menlo,monospace;letter-spacing:.3em;color:#ff9a4d}
+
 @media (prefers-reduced-motion:reduce){
-  :is(.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft,.scene-pixelcore) *,:is(.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft,.scene-pixelcore) *::after{animation:none!important}
+  :is(.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft,.scene-pixelcore,.scene-sprite-stacking) *,:is(.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft,.scene-pixelcore,.scene-sprite-stacking) *::after{animation:none!important}
 }

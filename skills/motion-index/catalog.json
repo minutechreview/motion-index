@@ -157,6 +157,15 @@
       "authorUrl": "https://github.com/xikhar"
     },
     {
+      "id": "danielwhspritestack",
+      "author": "Daniel White",
+      "name": "Daniel White · sprite-stacking",
+      "project": "sprite-stacking",
+      "description": "An MIT-licensed agent skill that makes fake-3D rotatable pixel art: a small strip of flat top-down slices, stacked and spun, gives every angle of a car, tree or building from one sheet.",
+      "url": "https://github.com/danielwh2/sprite-stacking",
+      "authorUrl": "https://github.com/danielwh2"
+    },
+    {
       "id": "livingascii",
       "author": "yusen-dev",
       "name": "yusen-dev · living-ascii",
@@ -2005,6 +2014,27 @@
         "authorUrl": "https://github.com/xikhar"
       },
       "prompt": "Create an original motion-graphics piece inspired by “Lit pixel scene” for [YOUR TOPIC OR BRAND].\n\nVisual direction: Chunky crisp pixels in depth planes (far skyline, mid street, near foreground) on a deep blue night, with computed 2D light: warm pools under lamps, glowing yellow windows, soft bloom, rain streaks and puddles that mirror the lights. No smoothing, a limited palette, no text.\nMotion: Keep the scene calm and alive with small loops only: rain falling in steps, a window flickering, steam curling, a slow train passing far behind; the light pools breathe slightly and nothing else moves. Snap every position to the pixel grid.\nBest suited to: Cosy loops, music and lo-fi visuals, game intros, atmosphere shots and story backdrops.\n\nReference credit: Shikhar · pixelcore\nOriginal reference: https://github.com/xikhar/pixelcore\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "sprite-stacking",
+      "index": 86,
+      "added": "2026-12-06",
+      "title": "Sprite-stacked turntable",
+      "category": "3D",
+      "description": "A tiny pixel object that spins like a real 3D model, built from a stack of flat slices.",
+      "look": "Chunky crisp pixel art seen from a high three-quarter top-down camera: one object (a vehicle, tree or building) made of dozens of thin top-down slices stacked bottom to top, with a single dark outline around the whole shape and a flat dark floor with a soft ground shadow. Limited hue-shifted palette, no smoothing, no blur.",
+      "motion": "Rotate every slice by the same angle, squash them vertically to about 75%, and lift each one 1 px above the last, so the object turns smoothly through every angle from a single strip. Spin it once every 6–8 seconds, or grow it slice by slice from the ground; keep the scale an exact whole number so the pixels stay sharp.",
+      "use": "Game and app heroes, pixel-art product reveals, vehicle and prop showcases, loading screens and short loops",
+      "source": {
+        "id": "danielwhspritestack",
+        "author": "Daniel White",
+        "name": "Daniel White · sprite-stacking",
+        "project": "sprite-stacking",
+        "description": "An MIT-licensed agent skill that makes fake-3D rotatable pixel art: a small strip of flat top-down slices, stacked and spun, gives every angle of a car, tree or building from one sheet.",
+        "url": "https://github.com/danielwh2/sprite-stacking",
+        "authorUrl": "https://github.com/danielwh2"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Sprite-stacked turntable” for [YOUR TOPIC OR BRAND].\n\nVisual direction: Chunky crisp pixel art seen from a high three-quarter top-down camera: one object (a vehicle, tree or building) made of dozens of thin top-down slices stacked bottom to top, with a single dark outline around the whole shape and a flat dark floor with a soft ground shadow. Limited hue-shifted palette, no smoothing, no blur.\nMotion: Rotate every slice by the same angle, squash them vertically to about 75%, and lift each one 1 px above the last, so the object turns smoothly through every angle from a single strip. Spin it once every 6–8 seconds, or grow it slice by slice from the ground; keep the scale an exact whole number so the pixels stay sharp.\nBest suited to: Game and app heroes, pixel-art product reveals, vehicle and prop showcases, loading screens and short loops.\n\nReference credit: Daniel White · sprite-stacking\nOriginal reference: https://github.com/danielwh2/sprite-stacking\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Build it as a deterministic three.js scene: real geometry, lights and a camera, no pre-rendered images or downloaded models, every frame driven by one seekable time value. Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
     }
   ]
 }
