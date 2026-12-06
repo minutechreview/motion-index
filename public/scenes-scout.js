@@ -1,3 +1,4 @@
+import './sprite-stack.js';
 // Preview scenes for styles found by the daily motion scout and approved by Rayan (9 Nov 2026).
 // Each export is static markup; the motion lives in /scenes-scout.css. Base styles show the finished frame,
 // so reduced-motion users still see a complete scene. All artwork is original; the creators are credited in the catalog.
@@ -83,6 +84,9 @@ const pixelScene = `<div class="px-sky"></div><div class="px-train"><b></b><b></
 <div class="px-lamp"><span></span><b></b></div><div class="px-pool"></div><div class="px-ground"></div><div class="px-puddle"></div>
 <div class="px-rain">${pixelRain}</div><small class="px-cap">LIT PIXELS</small>`;
 
+// Sprite stacking (from danielwh2/sprite-stacking): a canvas turntable of a 56-slice pixel tuk-tuk, drawn by /sprite-stack.js.
+const spriteStack = `<canvas class="ss-cv"></canvas><small class="ss-cap">56 SLICES → 360°</small>`;
+
 export const scoutShapes = {
   'rpg-dialog': rpgDialog,
   'day-night': dayNight,
@@ -94,4 +98,5 @@ export const scoutShapes = {
   'ascii-bloom': asciiBloom,
   papercraft: paperPopup,
   pixelcore: pixelScene,
+  'sprite-stacking': spriteStack,
 };
