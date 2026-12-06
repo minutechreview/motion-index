@@ -74,6 +74,15 @@ const paperPopup = `<div class="pp-cam"><div class="pp-book"><b class="pp-page">
 <i class="pp-sun"></i><i class="pp-fig" style="--x:30%;--k:5"></i><i class="pp-fig" style="--x:39%;--k:6"></i></div></div>
 <small class="pp-cap">FOLD OPEN → TELL THE STORY</small>`;
 
+// Lit pixel scene (from xikhar/pixelcore): a chunky night street built from square blocks. Lamp and window light pools
+// breathe, one window flickers, rain pixels fall in steps and a train crosses far behind. Rain columns are pseudo-random.
+const pixelRain = Array.from({ length: 22 }, (_, k) => `<i style="--x:${(k * 37 + 11) % 97}%;--d:${(k * 0.37) % 1.6}s;--s:${1.1 + (k % 3) * 0.25}s"></i>`).join('');
+const pixelScene = `<div class="px-sky"></div><div class="px-train"><b></b><b></b><b></b></div>
+<div class="px-city"><u class="px-b1"></u><u class="px-b2"></u><u class="px-b3"></u></div>
+<i class="px-win" style="--x:18%;--y:46%"></i><i class="px-win px-fl" style="--x:30%;--y:60%"></i><i class="px-win" style="--x:70%;--y:50%"></i><i class="px-win" style="--x:82%;--y:64%"></i>
+<div class="px-lamp"><span></span><b></b></div><div class="px-pool"></div><div class="px-ground"></div><div class="px-puddle"></div>
+<div class="px-rain">${pixelRain}</div><small class="px-cap">LIT PIXELS</small>`;
+
 export const scoutShapes = {
   'rpg-dialog': rpgDialog,
   'day-night': dayNight,
@@ -84,4 +93,5 @@ export const scoutShapes = {
   'moving-explainer': movingExplainer,
   'ascii-bloom': asciiBloom,
   papercraft: paperPopup,
+  pixelcore: pixelScene,
 };
