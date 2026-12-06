@@ -148,6 +148,15 @@
       "authorUrl": "https://github.com/xikhar"
     },
     {
+      "id": "xikharpixelcore",
+      "author": "Shikhar (@xikhar)",
+      "name": "Shikhar · pixelcore",
+      "project": "pixelcore",
+      "description": "An MIT-licensed zero-dependency WebGL2 agent skill for pixel art games and animations: chunky layered scenes with computed 2D light, rain, reflections and small living motion.",
+      "url": "https://github.com/xikhar/pixelcore",
+      "authorUrl": "https://github.com/xikhar"
+    },
+    {
       "id": "livingascii",
       "author": "yusen-dev",
       "name": "yusen-dev · living-ascii",
@@ -1975,6 +1984,27 @@
         "authorUrl": "https://github.com/xikhar"
       },
       "prompt": "Create an original motion-graphics piece inspired by “Paper pop-up story” for [YOUR TOPIC OR BRAND].\n\nVisual direction: Cut-paper layers with visible fibre grain in warm cream, terracotta and sage, folding up out of an open book or the ground: a flat-topped rock fortress, rolling hills, a low sun disc and tiny paper figures, soft contact shadows under every layer and warm golden light.\nMotion: Fold the layers up one by one from back to front with a small overshoot, then glide the camera slowly through the scene so the layers slide past each other in parallax; paper figures pop up last and a short caption lands per beat, in time with the narration.\nBest suited to: Narrated history and place stories, explainers and reels about a landmark, person or event.\n\nReference credit: Shikhar · papercraft\nOriginal reference: https://github.com/xikhar/papercraft\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Build it as a deterministic three.js scene: real geometry, lights and a camera, no pre-rendered images or downloaded models, every frame driven by one seekable time value. Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "pixelcore",
+      "index": 85,
+      "added": "2026-12-06",
+      "title": "Lit pixel scene",
+      "category": "Illustration",
+      "description": "A peaceful layered pixel-art scene, lit by lamps and glowing windows in the rain.",
+      "look": "Chunky crisp pixels in depth planes (far skyline, mid street, near foreground) on a deep blue night, with computed 2D light: warm pools under lamps, glowing yellow windows, soft bloom, rain streaks and puddles that mirror the lights. No smoothing, a limited palette, no text.",
+      "motion": "Keep the scene calm and alive with small loops only: rain falling in steps, a window flickering, steam curling, a slow train passing far behind; the light pools breathe slightly and nothing else moves. Snap every position to the pixel grid.",
+      "use": "Cosy loops, music and lo-fi visuals, game intros, atmosphere shots and story backdrops",
+      "source": {
+        "id": "xikharpixelcore",
+        "author": "Shikhar (@xikhar)",
+        "name": "Shikhar · pixelcore",
+        "project": "pixelcore",
+        "description": "An MIT-licensed zero-dependency WebGL2 agent skill for pixel art games and animations: chunky layered scenes with computed 2D light, rain, reflections and small living motion.",
+        "url": "https://github.com/xikhar/pixelcore",
+        "authorUrl": "https://github.com/xikhar"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Lit pixel scene” for [YOUR TOPIC OR BRAND].\n\nVisual direction: Chunky crisp pixels in depth planes (far skyline, mid street, near foreground) on a deep blue night, with computed 2D light: warm pools under lamps, glowing yellow windows, soft bloom, rain streaks and puddles that mirror the lights. No smoothing, a limited palette, no text.\nMotion: Keep the scene calm and alive with small loops only: rain falling in steps, a window flickering, steam curling, a slow train passing far behind; the light pools breathe slightly and nothing else moves. Snap every position to the pixel grid.\nBest suited to: Cosy loops, music and lo-fi visuals, game intros, atmosphere shots and story backdrops.\n\nReference credit: Shikhar · pixelcore\nOriginal reference: https://github.com/xikhar/pixelcore\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
     }
   ]
 }

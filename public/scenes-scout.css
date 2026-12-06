@@ -1,5 +1,5 @@
 /* Motion for the scout-picked styles (scenes-scout.js). Sizes use container units so the cards scale. */
-.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft{container-type:size;overflow:hidden}
+.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft,.scene-pixelcore{container-type:size;overflow:hidden}
 
 /* RPG dialogue box */
 .scene-rpg-dialog{background:#7ec8f0;image-rendering:pixelated}
@@ -197,6 +197,31 @@
 @keyframes u-pp-pop{0%,22%{transform:translateZ(calc(var(--k) * 5cqmin)) scaleY(0)}34%{transform:translateZ(calc(var(--k) * 5cqmin)) scaleY(1.15)}40%,86%{transform:translateZ(calc(var(--k) * 5cqmin)) scaleY(1)}96%,100%{transform:translateZ(calc(var(--k) * 5cqmin)) scaleY(0)}}
 @keyframes u-pp-cam{0%,100%{transform:rotateX(16deg) rotateY(-10deg) translateZ(0)}50%{transform:rotateX(10deg) rotateY(9deg) translateZ(8cqmin)}}
 
+/* Lit pixel scene: 6 s loop, everything on a 2cqw pixel grid (steps() motion, hard edges, no blur). Base = lit and still. */
+.scene-pixelcore{--p:2cqw;background:#10142b;image-rendering:pixelated}
+.px-sky{position:absolute;inset:0 0 40%;background:linear-gradient(#10142b 0 25%,#1a2046 25% 50%,#262b5c 50% 75%,#33346d 75%)}
+.px-train{position:absolute;left:0;top:44%;height:calc(var(--p) * 2);display:flex;gap:var(--p);animation:u-px-train 6s steps(30) infinite}
+.px-train b{width:calc(var(--p) * 7);height:100%;background:#1b1d3a;box-shadow:inset 0 calc(var(--p) * .5) 0 #ffd57a}
+.px-city{position:absolute;left:0;right:0;bottom:32%;height:34%}
+.px-city u{position:absolute;bottom:0;background:#171a38;box-shadow:inset calc(var(--p) * -1) 0 0 #0f1230}
+.px-b1{left:4%;width:24%;height:70%}.px-b2{left:34%;width:30%;height:100%}.px-b3{left:70%;width:26%;height:78%}
+.px-win{position:absolute;left:var(--x);top:var(--y);width:calc(var(--p) * 2);height:calc(var(--p) * 2);background:#ffd57a;box-shadow:0 0 0 var(--p) rgb(255 190 90 / .25),0 0 calc(var(--p) * 4) calc(var(--p) * 1) rgb(255 170 70 / .35)}
+.px-fl{animation:u-px-flick 3s steps(1) infinite}
+.px-ground{position:absolute;left:0;right:0;bottom:0;height:32%;background:#1a1d3b;border-top:var(--p) solid #2b2f5c}
+.px-lamp{position:absolute;left:48%;bottom:32%;width:var(--p);height:34%;background:#0c0e22}
+.px-lamp span{position:absolute;left:calc(var(--p) * -2);top:calc(var(--p) * -1);width:calc(var(--p) * 5);height:var(--p);background:#0c0e22}
+.px-lamp b{position:absolute;left:calc(var(--p) * 1);top:0;width:calc(var(--p) * 2);height:calc(var(--p) * 2);background:#fff0b8;box-shadow:0 0 0 var(--p) rgb(255 220 130 / .45)}
+.px-pool{position:absolute;left:30%;right:20%;bottom:20%;height:30%;border-radius:50%;
+ background:radial-gradient(closest-side,rgb(255 205 110 / .55) 0 35%,rgb(255 180 80 / .3) 35% 65%,rgb(255 160 60 / .12) 65% 100%);animation:u-px-pool 3s steps(4) infinite}
+.px-puddle{position:absolute;left:12%;bottom:6%;width:34%;height:9%;background:#2c3a78;box-shadow:inset 0 calc(var(--p) * .5) 0 #ffd57a,calc(var(--p) * 2) 0 0 #2c3a78}
+.px-rain{position:absolute;inset:0;overflow:hidden}
+.px-rain i{position:absolute;left:var(--x);top:-6%;width:calc(var(--p) * .6);height:calc(var(--p) * 2);background:#9fb4ff;opacity:.7;animation:u-px-rain var(--s) steps(8) infinite;animation-delay:calc(var(--d) * -1)}
+.px-cap{position:absolute;left:0;right:0;bottom:3%;text-align:center;font:700 1.7cqw/1 ui-monospace,Menlo,monospace;letter-spacing:.3em;color:#ffd57a}
+@keyframes u-px-train{from{translate:-30cqw 0}to{translate:110cqw 0}}
+@keyframes u-px-flick{0%,40%,60%,100%{opacity:1}45%,55%{opacity:.15}}
+@keyframes u-px-pool{0%,100%{opacity:1}50%{opacity:.7}}
+@keyframes u-px-rain{from{translate:0 0}to{translate:calc(var(--p) * -1) 112cqh}}
+
 @media (prefers-reduced-motion:reduce){
-  :is(.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft) *,:is(.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft) *::after{animation:none!important}
+  :is(.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft,.scene-pixelcore) *,:is(.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft,.scene-pixelcore) *::after{animation:none!important}
 }
