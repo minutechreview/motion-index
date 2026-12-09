@@ -166,6 +166,15 @@
       "authorUrl": "https://github.com/danielwh2"
     },
     {
+      "id": "bilalliquidglass",
+      "author": "Bilal Gürşen",
+      "name": "Bilal Gürşen · Liquid Glass UI",
+      "project": "Liquid Glass UI",
+      "description": "MIT-licensed React components drawn in WebGL2: tabs, switches, buttons and badges made of refracting glass that bends the page behind it, with spring physics and a full-page colour sweep.",
+      "url": "https://github.com/bilalgursen/liquid-glass",
+      "authorUrl": "https://github.com/bilalgursen"
+    },
+    {
       "id": "livingascii",
       "author": "yusen-dev",
       "name": "yusen-dev · living-ascii",
@@ -2035,6 +2044,27 @@
         "authorUrl": "https://github.com/danielwh2"
       },
       "prompt": "Create an original motion-graphics piece inspired by “Sprite-stacked turntable” for [YOUR TOPIC OR BRAND].\n\nVisual direction: Chunky crisp pixel art seen from a high three-quarter top-down camera: one object (a vehicle, tree or building) made of dozens of thin top-down slices stacked bottom to top, with a single dark outline around the whole shape and a flat dark floor with a soft ground shadow. Limited hue-shifted palette, no smoothing, no blur.\nMotion: Rotate every slice by the same angle, squash them vertically to about 75%, and lift each one 1 px above the last, so the object turns smoothly through every angle from a single strip. Spin it once every 6–8 seconds, or grow it slice by slice from the ground; keep the scale an exact whole number so the pixels stay sharp.\nBest suited to: Game and app heroes, pixel-art product reveals, vehicle and prop showcases, loading screens and short loops.\n\nReference credit: Daniel White · sprite-stacking\nOriginal reference: https://github.com/danielwh2/sprite-stacking\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Build it as a deterministic three.js scene: real geometry, lights and a camera, no pre-rendered images or downloaded models, every frame driven by one seekable time value. Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "liquid-glass",
+      "index": 87,
+      "added": "2026-12-09",
+      "title": "Liquid glass controls",
+      "category": "Interface",
+      "description": "UI controls made of clear glass that bend the page behind them and move on springs.",
+      "look": "Clear refracting glass controls over a vivid, busy background: a segmented tab bar whose selection is a magnifying lens, a switch whose knob swells into a clear lens as it crosses, and a small badge whose text bends as it flows past the rim. Thin bright rims, a soft inner highlight, faint chromatic fringing at the edges and no heavy frosting, so the colour and type behind stay sharp and visibly bent.",
+      "motion": "Everything moves on springs, never on linear easing: the tab lens travels with a slight overshoot and stretches wide while it moves, the switch knob lifts into a bigger lens mid-way and settles back into a solid knob, and a band of colour sweeps across the whole page to turn it to a new palette. For a React app, install the real components from the reference with the shadcn CLI instead of re-implementing the WebGL lens.",
+      "use": "App and product UI showcases, launch videos for apps, settings and onboarding screens, design-system reels and interactive landing pages",
+      "source": {
+        "id": "bilalliquidglass",
+        "author": "Bilal Gürşen",
+        "name": "Bilal Gürşen · Liquid Glass UI",
+        "project": "Liquid Glass UI",
+        "description": "MIT-licensed React components drawn in WebGL2: tabs, switches, buttons and badges made of refracting glass that bends the page behind it, with spring physics and a full-page colour sweep.",
+        "url": "https://github.com/bilalgursen/liquid-glass",
+        "authorUrl": "https://github.com/bilalgursen"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Liquid glass controls” for [YOUR TOPIC OR BRAND].\n\nVisual direction: Clear refracting glass controls over a vivid, busy background: a segmented tab bar whose selection is a magnifying lens, a switch whose knob swells into a clear lens as it crosses, and a small badge whose text bends as it flows past the rim. Thin bright rims, a soft inner highlight, faint chromatic fringing at the edges and no heavy frosting, so the colour and type behind stay sharp and visibly bent.\nMotion: Everything moves on springs, never on linear easing: the tab lens travels with a slight overshoot and stretches wide while it moves, the switch knob lifts into a bigger lens mid-way and settles back into a solid knob, and a band of colour sweeps across the whole page to turn it to a new palette. For a React app, install the real components from the reference with the shadcn CLI instead of re-implementing the WebGL lens.\nBest suited to: App and product UI showcases, launch videos for apps, settings and onboarding screens, design-system reels and interactive landing pages.\n\nReference credit: Bilal Gürşen · Liquid Glass UI\nOriginal reference: https://github.com/bilalgursen/liquid-glass\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
     }
   ]
 }

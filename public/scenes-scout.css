@@ -1,5 +1,5 @@
 /* Motion for the scout-picked styles (scenes-scout.js). Sizes use container units so the cards scale. */
-.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft,.scene-pixelcore,.scene-sprite-stacking{container-type:size;overflow:hidden}
+.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft,.scene-pixelcore,.scene-sprite-stacking,.scene-liquid-glass{container-type:size;overflow:hidden}
 
 /* RPG dialogue box */
 .scene-rpg-dialog{background:#7ec8f0;image-rendering:pixelated}
@@ -227,6 +227,54 @@
 .ss-cv{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
 .ss-cap{position:absolute;left:0;right:0;bottom:3%;text-align:center;font:700 1.7cqw/1 ui-monospace,Menlo,monospace;letter-spacing:.3em;color:#ff9a4d}
 
+/* Liquid glass controls: 8 s loop. --lg-t is the selected tab (0..2) and drives the lens and its magnified label copy;
+   spring overshoot comes from cubic-bezier(.3,1.6,.45,1) segments. A colour band sweeps the page at 38% and back at 86%.
+   Base styles = middle tab selected, switch on, warm page (reduced motion). */
+@property --lg-t{syntax:'<number>';inherits:true;initial-value:1}
+.scene-liquid-glass{background:#ff7a45;font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+.lg-page{position:absolute;inset:0;animation:u-lg-lean 8s ease-in-out infinite}
+.lg-bg{position:absolute;inset:0}
+.lg-a{background:radial-gradient(circle at 18% 78%,#ffd23f 0 12cqw,transparent 12.2cqw),radial-gradient(circle at 84% 22%,#ff3d7f 0 15cqw,transparent 15.2cqw),
+ repeating-linear-gradient(115deg,#ff7a45 0 5cqw,#ff9d4a 5cqw 10cqw,#ff5a5f 10cqw 15cqw)}
+.lg-b{background:radial-gradient(circle at 80% 80%,#7cf5c8 0 13cqw,transparent 13.2cqw),radial-gradient(circle at 16% 24%,#8b5cff 0 15cqw,transparent 15.2cqw),
+ repeating-linear-gradient(115deg,#2f6bff 0 5cqw,#3d8bff 5cqw 10cqw,#19b3c4 10cqw 15cqw);clip-path:inset(0 100% 0 0);animation:u-lg-swap 8s linear infinite}
+.lg-word{position:absolute;left:0;right:0;top:34%;text-align:center;font:900 30cqw/1 system-ui,sans-serif;letter-spacing:-.06em;color:rgb(255 255 255 / .3)}
+.lg-sweep{position:absolute;top:-20%;bottom:-20%;left:0;width:22cqw;rotate:12deg;translate:-40cqw 0;opacity:0;
+ background:linear-gradient(90deg,transparent,rgb(255 255 255 / .55) 40%,rgb(255 255 255 / .75) 50%,rgb(255 255 255 / .55) 60%,transparent);
+ backdrop-filter:blur(1.4cqw) saturate(1.6);filter:blur(.6cqw);animation:u-lg-sweep 8s linear infinite}
+.lg-tabs{--lg-w:20.5cqw;position:absolute;left:18cqw;width:64cqw;top:15cqh;height:16cqh;border-radius:99px;
+ background:rgb(255 255 255 / .16);backdrop-filter:blur(.5cqw) saturate(1.4);box-shadow:inset 0 0 0 .25cqw rgb(255 255 255 / .45),0 1.6cqw 3cqw rgb(60 10 30 / .22);
+ animation:u-lg-tab 8s infinite}
+.lg-row{position:absolute;inset:0;padding:0 1.5cqw;display:grid;grid-template-columns:repeat(3,1fr);place-items:center;font-weight:650;font-size:4.2cqw;color:#fff;letter-spacing:-.01em}
+.lg-lens{position:absolute;top:1.4cqh;bottom:1.4cqh;width:var(--lg-w);left:calc(1.5cqw + var(--lg-t) * var(--lg-w));border-radius:99px;overflow:hidden;
+ background:radial-gradient(120% 90% at 50% 10%,rgb(255 255 255 / .5),rgb(255 255 255 / .12) 60%);backdrop-filter:blur(.15cqw) saturate(1.9) brightness(1.08);
+ box-shadow:inset 0 0 0 .3cqw rgb(255 255 255 / .85),inset .5cqw -.6cqw 1cqw rgb(255 80 160 / .35),inset -.5cqw .6cqw 1cqw rgb(80 200 255 / .35),0 1cqw 2cqw rgb(0 0 0 / .18);
+ animation:u-lg-stretch 8s infinite}
+.lg-lens .lg-row{inset:-1.4cqh auto;width:64cqw;left:calc(-1.5cqw - var(--lg-t) * var(--lg-w));color:#1b1030;scale:1.24;transform-origin:calc(1.5cqw + (var(--lg-t) + .5) * var(--lg-w)) 50%}
+.lg-switch{position:absolute;left:20cqw;top:56cqh;width:22cqw;height:12cqw;border-radius:99px;background:#34d17a;
+ box-shadow:inset 0 .4cqw 1cqw rgb(0 0 0 / .25),0 0 0 .25cqw rgb(255 255 255 / .5);animation:u-lg-track 8s infinite}
+.lg-switch b{position:absolute;top:1.3cqw;left:11.3cqw;width:9.4cqw;height:9.4cqw;border-radius:50%;background:#fff;
+ box-shadow:0 .5cqw 1.2cqw rgb(0 0 0 / .25);animation:u-lg-knob 8s infinite}
+.lg-badge{position:absolute;left:52cqw;top:56cqh;width:28cqw;height:12cqw;border-radius:99px;overflow:hidden;
+ background:rgb(255 255 255 / .18);backdrop-filter:blur(.4cqw) saturate(1.5);box-shadow:inset 0 0 0 .25cqw rgb(255 255 255 / .7),inset 0 -1.2cqw 1.6cqw rgb(255 255 255 / .25)}
+.lg-badge i{position:absolute;left:0;top:50%;margin-top:-2.3cqw;font:800 3.8cqw/1.2 ui-monospace,Menlo,monospace;font-style:normal;color:#fff;text-shadow:0 .2cqw .6cqw rgb(0 0 0 / .25);
+ translate:12cqw 0;animation:u-lg-flow 4.25s linear infinite;animation-delay:calc(var(--k) * .25s - 4.25s)}
+.lg-cap{position:absolute;left:0;right:0;bottom:4%;text-align:center;font:700 1.7cqw/1 ui-monospace,Menlo,monospace;letter-spacing:.3em;color:#fff;opacity:.85}
+@keyframes u-lg-tab{0%,10%{--lg-t:0;animation-timing-function:cubic-bezier(.3,1.6,.45,1)}24%,46%{--lg-t:1;animation-timing-function:cubic-bezier(.3,1.6,.45,1)}
+ 60%,70%{--lg-t:2;animation-timing-function:cubic-bezier(.3,1.4,.45,1)}86%,100%{--lg-t:0}}
+@keyframes u-lg-stretch{0%,10%,24%,46%,60%,70%,86%,100%{scale:1 1}15%,51%,76%{scale:1.22 1.12}}
+@keyframes u-lg-track{0%,22%{background:#8a8f9c}30%,70%{background:#34d17a}78%,100%{background:#8a8f9c}}
+@keyframes u-lg-knob{0%,20%{left:1.3cqw;scale:1;background:#fff;backdrop-filter:none;animation-timing-function:cubic-bezier(.3,1.5,.45,1)}
+ 25%{scale:1.45;background:rgb(255 255 255 / .18);backdrop-filter:saturate(2) brightness(1.15);box-shadow:inset 0 0 0 .3cqw #fff,inset .4cqw -.4cqw .8cqw rgb(255 80 160 / .4),0 .6cqw 1.4cqw rgb(0 0 0 / .2)}
+ 32%,70%{left:11.3cqw;scale:1;background:#fff;animation-timing-function:cubic-bezier(.3,1.5,.45,1)}
+ 75%{scale:1.45;background:rgb(255 255 255 / .18);backdrop-filter:saturate(2) brightness(1.15);box-shadow:inset 0 0 0 .3cqw #fff,inset .4cqw -.4cqw .8cqw rgb(80 200 255 / .4),0 .6cqw 1.4cqw rgb(0 0 0 / .2)}
+ 82%,100%{left:1.3cqw;scale:1;background:#fff}}
+@keyframes u-lg-flow{from{translate:38cqw 0;scale:1}50%{translate:12.5cqw 0;scale:1.3 1.5}to{translate:-13cqw 0;scale:1}}
+@keyframes u-lg-swap{0%,38%{clip-path:inset(0 100% 0 0)}50%{clip-path:inset(0 0 0 0)}86%{clip-path:inset(0 0 0 0)}98%,100%{clip-path:inset(0 0 0 100%)}}
+@keyframes u-lg-sweep{0%,37%{translate:-40cqw 0;opacity:0}38%{translate:-30cqw 0;opacity:1}50%{translate:110cqw 0;opacity:1}51%,85%{translate:-40cqw 0;opacity:0}
+ 86%{translate:-30cqw 0;opacity:1}98%{translate:110cqw 0;opacity:1}99%,100%{translate:110cqw 0;opacity:0}}
+@keyframes u-lg-lean{0%,30%,54%,80%,100%{scale:1}36%,84%{scale:.97}}
+
 @media (prefers-reduced-motion:reduce){
-  :is(.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft,.scene-pixelcore,.scene-sprite-stacking) *,:is(.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft,.scene-pixelcore,.scene-sprite-stacking) *::after{animation:none!important}
+  :is(.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft,.scene-pixelcore,.scene-sprite-stacking,.scene-liquid-glass) *,:is(.scene-rpg-dialog,.scene-day-night,.scene-flat-to-3d,.scene-thread-type,.scene-living-ascii,.scene-splash-motion,.scene-moving-explainer,.scene-ascii-bloom,.scene-papercraft,.scene-pixelcore,.scene-sprite-stacking,.scene-liquid-glass) *::after{animation:none!important}
 }

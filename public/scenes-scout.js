@@ -87,6 +87,16 @@ const pixelScene = `<div class="px-sky"></div><div class="px-train"><b></b><b></
 // Sprite stacking (from danielwh2/sprite-stacking): a canvas turntable of a 56-slice pixel tuk-tuk, drawn by /sprite-stack.js.
 const spriteStack = `<canvas class="ss-cv"></canvas><small class="ss-cap">56 SLICES → 360°</small>`;
 
+// Liquid glass controls (from bilalgursen/liquid-glass): an original CSS evocation, not the WebGL lens. The tab lens carries
+// a magnified copy of the labels, the switch knob swells into clear glass, badge letters grow as they pass the rim.
+const lgTabs = ['Home', 'Mixes', 'Radio'].map(t => `<span>${t}</span>`).join('');
+const lgFlow = [...'LIQUID · GLASS · '].map((ch, k) => `<i style="--k:${k}">${ch === ' ' ? '&nbsp;' : ch}</i>`).join('');
+const liquidGlass = `<div class="lg-page"><div class="lg-bg lg-a"></div><div class="lg-bg lg-b"></div><div class="lg-word">glass</div></div>
+<div class="lg-sweep"></div>
+<div class="lg-tabs"><div class="lg-row">${lgTabs}</div><div class="lg-lens"><div class="lg-row">${lgTabs}</div></div></div>
+<div class="lg-switch"><b></b></div><div class="lg-badge">${lgFlow}</div>
+<small class="lg-cap">REFRACTING LENS · SPRINGS</small>`;
+
 export const scoutShapes = {
   'rpg-dialog': rpgDialog,
   'day-night': dayNight,
@@ -99,4 +109,5 @@ export const scoutShapes = {
   papercraft: paperPopup,
   pixelcore: pixelScene,
   'sprite-stacking': spriteStack,
+  'liquid-glass': liquidGlass,
 };
