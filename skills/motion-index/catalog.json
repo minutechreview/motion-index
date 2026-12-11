@@ -184,6 +184,60 @@
       "authorUrl": "https://github.com/yusen-dev"
     },
     {
+      "id": "mgstyles",
+      "author": "Vincentwei1021",
+      "name": "Vincentwei1021 · 15 Motion Design Styles",
+      "project": "15 Motion Design Styles (mg-styles-15)",
+      "description": "An MIT-licensed set of fifteen 10-second motion-design films, one style each, with every picture and sound written as code by Claude Opus 5.5 and published with its style notes, full prompt and complete source.",
+      "url": "https://github.com/Vincentwei1021/mg-styles-15",
+      "authorUrl": "https://github.com/Vincentwei1021"
+    },
+    {
+      "id": "anidoodle",
+      "author": "Alex Greenshpun",
+      "name": "Alex Greenshpun · anidoodle",
+      "project": "anidoodle",
+      "description": "An Apache-2.0 agent skill that draws illustrations, drawing timelapses, films and interactive web art in code, in 32 hand-made styles, so every render comes out identical.",
+      "url": "https://github.com/alexgreensh/anidoodle",
+      "authorUrl": "https://github.com/alexgreensh"
+    },
+    {
+      "id": "sakugavfx",
+      "author": "Justin Finkelman",
+      "name": "Justin Finkelman · Sakuga VFX",
+      "project": "Sakuga VFX",
+      "description": "MIT-licensed single-file web components: thirty-one ordinary UI controls that squash on springs and throw drawn anime effects (impact bursts, smoke puffs, speed lines) and brushed katakana sound words when used.",
+      "url": "https://github.com/finktheartist/sakuga-vfx",
+      "authorUrl": "https://github.com/finktheartist"
+    },
+    {
+      "id": "lineart",
+      "author": "JDhruv14",
+      "name": "JDhruv14 · line-art-animation",
+      "project": "line-art-animation",
+      "description": "An MIT-licensed agent skill and TypeScript library for animated line-art SVG: hand-inked figures that walk, ride and react to the pointer, in scenes that run from day to night.",
+      "url": "https://github.com/JDhruv14/line-art-animation",
+      "authorUrl": "https://github.com/JDhruv14"
+    },
+    {
+      "id": "webglfluid",
+      "author": "Pavel Dobryakov",
+      "name": "Pavel Dobryakov · WebGL Fluid Simulation",
+      "project": "WebGL Fluid Simulation",
+      "description": "An MIT-licensed real-time GPU fluid simulation in the browser: drag to stir coloured dye that swirls and curls, with shading, bloom and sun rays.",
+      "url": "https://github.com/PavelDoGreat/WebGL-Fluid-Simulation",
+      "authorUrl": "https://github.com/PavelDoGreat"
+    },
+    {
+      "id": "cinetic",
+      "author": "Leonxlnx",
+      "name": "Leonxlnx · cinetic",
+      "project": "cinetic",
+      "description": "An MIT-licensed agent skill that has a coding agent direct short launch films, update videos and teasers in Remotion, with a director’s method, a 192-piece motion library and tools that check pace and motion.",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "authorUrl": "https://github.com/Leonxlnx"
+    },
+    {
       "id": "futurepedia",
       "author": "Futurepedia",
       "name": "Futurepedia · 3D Style Atlas",
@@ -2065,6 +2119,342 @@
         "authorUrl": "https://github.com/bilalgursen"
       },
       "prompt": "Create an original motion-graphics piece inspired by “Liquid glass controls” for [YOUR TOPIC OR BRAND].\n\nVisual direction: Clear refracting glass controls over a vivid, busy background: a segmented tab bar whose selection is a magnifying lens, a switch whose knob swells into a clear lens as it crosses, and a small badge whose text bends as it flows past the rim. Thin bright rims, a soft inner highlight, faint chromatic fringing at the edges and no heavy frosting, so the colour and type behind stay sharp and visibly bent.\nMotion: Everything moves on springs, never on linear easing: the tab lens travels with a slight overshoot and stretches wide while it moves, the switch knob lifts into a bigger lens mid-way and settles back into a solid knob, and a band of colour sweeps across the whole page to turn it to a new palette. For a React app, install the real components from the reference with the shadcn CLI instead of re-implementing the WebGL lens.\nBest suited to: App and product UI showcases, launch videos for apps, settings and onboarding screens, design-system reels and interactive landing pages.\n\nReference credit: Bilal Gürşen · Liquid Glass UI\nOriginal reference: https://github.com/bilalgursen/liquid-glass\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "cel-boil",
+      "index": 88,
+      "added": "2026-12-11",
+      "title": "Line-boil cel animation",
+      "category": "Illustration",
+      "description": "Hand-drawn frame-by-frame animation whose ink lines boil and breathe.",
+      "look": "Warm cream paper with a light grain, thick black ink outlines redrawn with a slight wobble every couple of frames, and flat tomato-red and sunny-yellow fills that sit a little off the line like hand colouring. Hand-drawn cel effects: curling smoke puffs, sparks, star bursts and speed lines.",
+      "motion": "Animate on twos (a new drawing every second frame), switch to ones for fast action with a single stretched smear frame, and hold on threes. A match strikes, a small flame character jumps out with anticipation and squash and dances, bursts into smoke and sparks, and the effects gather into a hand-lettered title that keeps boiling on the hold.",
+      "use": "Playful brand idents, title cards, cartoon explainers and anything that should feel hand-made",
+      "source": {
+        "id": "mgstyles",
+        "author": "Vincentwei1021",
+        "name": "Vincentwei1021 · 15 Motion Design Styles",
+        "project": "15 Motion Design Styles (mg-styles-15)",
+        "description": "An MIT-licensed set of fifteen 10-second motion-design films, one style each, with every picture and sound written as code by Claude Opus 5.5 and published with its style notes, full prompt and complete source.",
+        "url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/05-cel-boil.md",
+        "authorUrl": "https://github.com/Vincentwei1021"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Line-boil cel animation” for [YOUR TOPIC OR BRAND].\n\nVisual direction: Warm cream paper with a light grain, thick black ink outlines redrawn with a slight wobble every couple of frames, and flat tomato-red and sunny-yellow fills that sit a little off the line like hand colouring. Hand-drawn cel effects: curling smoke puffs, sparks, star bursts and speed lines.\nMotion: Animate on twos (a new drawing every second frame), switch to ones for fast action with a single stretched smear frame, and hold on threes. A match strikes, a small flame character jumps out with anticipation and squash and dances, bursts into smoke and sparks, and the effects gather into a hand-lettered title that keeps boiling on the hold.\nBest suited to: Playful brand idents, title cards, cartoon explainers and anything that should feel hand-made.\n\nReference credit: Vincentwei1021 · 15 Motion Design Styles\nOriginal reference: https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/05-cel-boil.md\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "flat-explainer",
+      "index": 89,
+      "added": "2026-12-11",
+      "title": "Flat vector one-take",
+      "category": "Illustration",
+      "description": "A flat-colour explainer world told in one continuous camera move.",
+      "look": "Strictly flat vector shapes with no gradients in a bold palette of ultramarine, coral, sunflower, mint, cream and ink: a geometric city, a simple geometric character at a desk and clean negative space.",
+      "motion": "One hero moves at a time with a springy overshoot (anticipation, stretch, squash, settle): a dot drops in and becomes the sun, buildings pop up on a 2–4 frame stagger, the camera pushes into a window, a notification bubble grows into a shape wipe, icons burst in rhythm, and everything flies into a logo lockup with an elastic settle.",
+      "use": "SaaS and product explainers, onboarding films, annual reports and brand intros",
+      "source": {
+        "id": "mgstyles",
+        "author": "Vincentwei1021",
+        "name": "Vincentwei1021 · 15 Motion Design Styles",
+        "project": "15 Motion Design Styles (mg-styles-15)",
+        "description": "An MIT-licensed set of fifteen 10-second motion-design films, one style each, with every picture and sound written as code by Claude Opus 5.5 and published with its style notes, full prompt and complete source.",
+        "url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/01-flat-vector.md",
+        "authorUrl": "https://github.com/Vincentwei1021"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Flat vector one-take” for [YOUR TOPIC OR BRAND].\n\nVisual direction: Strictly flat vector shapes with no gradients in a bold palette of ultramarine, coral, sunflower, mint, cream and ink: a geometric city, a simple geometric character at a desk and clean negative space.\nMotion: One hero moves at a time with a springy overshoot (anticipation, stretch, squash, settle): a dot drops in and becomes the sun, buildings pop up on a 2–4 frame stagger, the camera pushes into a window, a notification bubble grows into a shape wipe, icons burst in rhythm, and everything flies into a logo lockup with an elastic settle.\nBest suited to: SaaS and product explainers, onboarding films, annual reports and brand intros.\n\nReference credit: Vincentwei1021 · 15 Motion Design Styles\nOriginal reference: https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/01-flat-vector.md\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "one-line",
+      "index": 90,
+      "added": "2026-12-11",
+      "title": "One-line drawing",
+      "category": "Illustration",
+      "description": "The whole film is one continuous gold line that keeps drawing the next shape.",
+      "look": "A deep midnight ground and a single champagne-gold line of constant 2–4 px width with round caps and a softly glowing pen tip, lots of empty space, and a thin letter-spaced serif wordmark.",
+      "motion": "Draw the line on with a stroke reveal that slows into corners. The end of each figure starts the next (a seed grows into a sapling, its branches become a building, the building runs into a skyline, the horizon loops into a monogram) while the camera drifts to follow the tip and older lines dim; the monogram fills with gold and the wordmark fades up.",
+      "use": "Luxury, architecture and finance brand films, and logo reveals",
+      "source": {
+        "id": "mgstyles",
+        "author": "Vincentwei1021",
+        "name": "Vincentwei1021 · 15 Motion Design Styles",
+        "project": "15 Motion Design Styles (mg-styles-15)",
+        "description": "An MIT-licensed set of fifteen 10-second motion-design films, one style each, with every picture and sound written as code by Claude Opus 5.5 and published with its style notes, full prompt and complete source.",
+        "url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/02-line-art.md",
+        "authorUrl": "https://github.com/Vincentwei1021"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “One-line drawing” for [YOUR TOPIC OR BRAND].\n\nVisual direction: A deep midnight ground and a single champagne-gold line of constant 2–4 px width with round caps and a softly glowing pen tip, lots of empty space, and a thin letter-spaced serif wordmark.\nMotion: Draw the line on with a stroke reveal that slows into corners. The end of each figure starts the next (a seed grows into a sapling, its branches become a building, the building runs into a skyline, the horizon loops into a monogram) while the camera drifts to follow the tip and older lines dim; the monogram fills with gold and the wordmark fades up.\nBest suited to: Luxury, architecture and finance brand films, and logo reveals.\n\nReference credit: Vincentwei1021 · 15 Motion Design Styles\nOriginal reference: https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/02-line-art.md\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "morph-chain",
+      "index": 91,
+      "added": "2026-12-11",
+      "title": "Icon morph chain",
+      "category": "Abstract",
+      "description": "One shape keeps turning into the next icon, on the beat.",
+      "look": "One clean flat hero shape at a time (a coffee cup, a sun, a gull, a paper plane, a location pin, a heart) centred on solid colour fields that change with each icon, ending on a simple logo and wordmark.",
+      "motion": "Morph each icon into the next through a simple in-between shape (a circle or capsule) with a little rotation and 10–15% squash and stretch, fastest in the middle of the move with short cushions at each end. Parts morph together (steam becomes sun rays), a colour wipe changes the background on every landing, and the outline never tangles mid-morph.",
+      "use": "Visual storytelling in explainers, keynote-style product moments and brand loops",
+      "source": {
+        "id": "mgstyles",
+        "author": "Vincentwei1021",
+        "name": "Vincentwei1021 · 15 Motion Design Styles",
+        "project": "15 Motion Design Styles (mg-styles-15)",
+        "description": "An MIT-licensed set of fifteen 10-second motion-design films, one style each, with every picture and sound written as code by Claude Opus 5.5 and published with its style notes, full prompt and complete source.",
+        "url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/08-morph.md",
+        "authorUrl": "https://github.com/Vincentwei1021"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Icon morph chain” for [YOUR TOPIC OR BRAND].\n\nVisual direction: One clean flat hero shape at a time (a coffee cup, a sun, a gull, a paper plane, a location pin, a heart) centred on solid colour fields that change with each icon, ending on a simple logo and wordmark.\nMotion: Morph each icon into the next through a simple in-between shape (a circle or capsule) with a little rotation and 10–15% squash and stretch, fastest in the middle of the move with short cushions at each end. Parts morph together (steam becomes sun rays), a colour wipe changes the background on every landing, and the outline never tangles mid-morph.\nBest suited to: Visual storytelling in explainers, keynote-style product moments and brand loops.\n\nReference credit: Vincentwei1021 · 15 Motion Design Styles\nOriginal reference: https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/08-morph.md\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "sticker-explainer",
+      "index": 92,
+      "added": "2026-12-11",
+      "title": "Sticker explainer canvas",
+      "category": "Editorial",
+      "description": "Photo stickers, icons and exact charts on one huge canvas, linked by camera moves.",
+      "look": "A calm blue-grey or off-white canvas, cut-out photos turned into stickers with a thick white outline and soft shadow, flat icons with thin leader-line labels, exact bar charts and maps, and plain equal-weight sans type in two or three colours plus one accent.",
+      "motion": "Lay everything out on one giant canvas and move a camera across it with long eased pans and zooms: from a sticker product photo to its exploded parts, to a grid of tiles that light up, to a bar chart that grows while its number counts up, to routes drawing across a map, then pull out to a bold title card with one huge number. Every line of narration brings in a new element.",
+      "use": "Science and knowledge explainers, finance breakdowns and company profiles",
+      "source": {
+        "id": "mgstyles",
+        "author": "Vincentwei1021",
+        "name": "Vincentwei1021 · 15 Motion Design Styles",
+        "project": "15 Motion Design Styles (mg-styles-15)",
+        "description": "An MIT-licensed set of fifteen 10-second motion-design films, one style each, with every picture and sound written as code by Claude Opus 5.5 and published with its style notes, full prompt and complete source.",
+        "url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/19-paperclip.md",
+        "authorUrl": "https://github.com/Vincentwei1021"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Sticker explainer canvas” for [YOUR TOPIC OR BRAND].\n\nVisual direction: A calm blue-grey or off-white canvas, cut-out photos turned into stickers with a thick white outline and soft shadow, flat icons with thin leader-line labels, exact bar charts and maps, and plain equal-weight sans type in two or three colours plus one accent.\nMotion: Lay everything out on one giant canvas and move a camera across it with long eased pans and zooms: from a sticker product photo to its exploded parts, to a grid of tiles that light up, to a bar chart that grows while its number counts up, to routes drawing across a map, then pull out to a bold title card with one huge number. Every line of narration brings in a new element.\nBest suited to: Science and knowledge explainers, finance breakdowns and company profiles.\n\nReference credit: Vincentwei1021 · 15 Motion Design Styles\nOriginal reference: https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/19-paperclip.md\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "hud-lock",
+      "index": 93,
+      "added": "2026-12-11",
+      "title": "Sci-fi HUD lock-on",
+      "category": "Interface",
+      "description": "A sci-fi heads-up display builds up and locks onto a target.",
+      "look": "Deep teal-black with thin cyan neon linework and an orange-red alert state: a hex grid, concentric rotating rings with tick marks, a radar sweep with blips, columns of small monospace numbers, typewriter status lines, sparklines and a wireframe globe or drone in the middle, with glow, scanlines and a slight colour fringe.",
+      "motion": "Draw the lines on in a staggered order, layer by layer, then bring the data alive: numbers flick for a few frames before settling, text types with a blinking cursor and the radar sweeps. When a target is found, corner brackets snap in from 1.4× to 1× and the whole display flips to orange with TARGET LOCKED and its coordinates.",
+      "use": "Tech reviews, gaming edits, AI product demos and space or defence explainers",
+      "source": {
+        "id": "mgstyles",
+        "author": "Vincentwei1021",
+        "name": "Vincentwei1021 · 15 Motion Design Styles",
+        "project": "15 Motion Design Styles (mg-styles-15)",
+        "description": "An MIT-licensed set of fifteen 10-second motion-design films, one style each, with every picture and sound written as code by Claude Opus 5.5 and published with its style notes, full prompt and complete source.",
+        "url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/22-hud.md",
+        "authorUrl": "https://github.com/Vincentwei1021"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Sci-fi HUD lock-on” for [YOUR TOPIC OR BRAND].\n\nVisual direction: Deep teal-black with thin cyan neon linework and an orange-red alert state: a hex grid, concentric rotating rings with tick marks, a radar sweep with blips, columns of small monospace numbers, typewriter status lines, sparklines and a wireframe globe or drone in the middle, with glow, scanlines and a slight colour fringe.\nMotion: Draw the lines on in a staggered order, layer by layer, then bring the data alive: numbers flick for a few frames before settling, text types with a blinking cursor and the radar sweeps. When a target is found, corner brackets snap in from 1.4× to 1× and the whole display flips to orange with TARGET LOCKED and its coordinates.\nBest suited to: Tech reviews, gaming edits, AI product demos and space or defence explainers.\n\nReference credit: Vincentwei1021 · 15 Motion Design Styles\nOriginal reference: https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/22-hud.md\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "cutout-collage",
+      "index": 94,
+      "added": "2026-12-11",
+      "title": "Cut-out collage",
+      "category": "Editorial",
+      "description": "Old photos and torn paper reassembled into a surreal moving collage.",
+      "look": "Newsprint or kraft paper, public-domain vintage photos cut out with a rough white scissor edge and a halftone screen, torn paper strips and tape, and bold red and black constructivist type on diagonals; proportions are playfully wrong.",
+      "motion": "Move on 12 frames a second (6 for some holds) with a couple of pixels of hand-placed jitter: a portrait’s head flips open like a lid and flowers, birds, planets and a rocket spill out, the jaw flaps on its own cut-out, hands slap pieces onto the page, and a page turn or paper tear carries to the end card.",
+      "use": "Music videos, culture and editorial pieces, street brands and offbeat explainers",
+      "source": {
+        "id": "mgstyles",
+        "author": "Vincentwei1021",
+        "name": "Vincentwei1021 · 15 Motion Design Styles",
+        "project": "15 Motion Design Styles (mg-styles-15)",
+        "description": "An MIT-licensed set of fifteen 10-second motion-design films, one style each, with every picture and sound written as code by Claude Opus 5.5 and published with its style notes, full prompt and complete source.",
+        "url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/06-collage.md",
+        "authorUrl": "https://github.com/Vincentwei1021"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Cut-out collage” for [YOUR TOPIC OR BRAND].\n\nVisual direction: Newsprint or kraft paper, public-domain vintage photos cut out with a rough white scissor edge and a halftone screen, torn paper strips and tape, and bold red and black constructivist type on diagonals; proportions are playfully wrong.\nMotion: Move on 12 frames a second (6 for some holds) with a couple of pixels of hand-placed jitter: a portrait’s head flips open like a lid and flowers, birds, planets and a rocket spill out, the jaw flaps on its own cut-out, hands slap pieces onto the page, and a page turn or paper tear carries to the end card.\nBest suited to: Music videos, culture and editorial pieces, street brands and offbeat explainers.\n\nReference credit: Vincentwei1021 · 15 Motion Design Styles\nOriginal reference: https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/06-collage.md\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "synthwave",
+      "index": 95,
+      "added": "2026-12-11",
+      "title": "Synthwave title",
+      "category": "Type",
+      "description": "An 80s outrun title: neon grid, striped sun and chrome type.",
+      "look": "A starry deep-purple sky, a striped retro sun fading magenta to orange to yellow, wireframe mountains, palm silhouettes and a magenta and cyan perspective grid; a chrome title with a multi-stop metal gradient and bevel highlight and a pink neon script word, each with a tight and a wide glow, plus VHS scanlines and colour bleed.",
+      "motion": "Open on VHS tracking noise and a PLAY label, fly low over the grid as it rushes toward the camera and the sun rises, slam the chrome title in with a lens flare and a glint sweeping across it, write the neon word on with a flicker like a tube lighting up, then ride on with a subtle tape wobble.",
+      "use": "Retro titles, music and gaming intros, event promos and nostalgia campaigns",
+      "source": {
+        "id": "mgstyles",
+        "author": "Vincentwei1021",
+        "name": "Vincentwei1021 · 15 Motion Design Styles",
+        "project": "15 Motion Design Styles (mg-styles-15)",
+        "description": "An MIT-licensed set of fifteen 10-second motion-design films, one style each, with every picture and sound written as code by Claude Opus 5.5 and published with its style notes, full prompt and complete source.",
+        "url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/10-synthwave.md",
+        "authorUrl": "https://github.com/Vincentwei1021"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Synthwave title” for [YOUR TOPIC OR BRAND].\n\nVisual direction: A starry deep-purple sky, a striped retro sun fading magenta to orange to yellow, wireframe mountains, palm silhouettes and a magenta and cyan perspective grid; a chrome title with a multi-stop metal gradient and bevel highlight and a pink neon script word, each with a tight and a wide glow, plus VHS scanlines and colour bleed.\nMotion: Open on VHS tracking noise and a PLAY label, fly low over the grid as it rushes toward the camera and the sun rises, slam the chrome title in with a lens flare and a glint sweeping across it, write the neon word on with a flicker like a tube lighting up, then ride on with a subtle tape wobble.\nBest suited to: Retro titles, music and gaming intros, event promos and nostalgia campaigns.\n\nReference credit: Vincentwei1021 · 15 Motion Design Styles\nOriginal reference: https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/10-synthwave.md\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "variety-captions",
+      "index": 96,
+      "added": "2026-12-11",
+      "title": "Variety-show captions",
+      "category": "Type",
+      "description": "Bouncy, colourful TV-show captions react to the footage.",
+      "look": "Footage (a pet or vlog clip) with chunky rounded captions built in layers (gradient fill, thick white stroke, coloured outer stroke and drop shadow) in hot pink, yellow and cyan, plus hand-drawn extras: a burst frame with speed lines, sweat drops, sparkles, bouncing question marks, a small whispered aside and a stamp.",
+      "motion": "Pop each caption in from 0 to 1.15 to 1 in about 8 frames, letter by letter on a 2-frame stagger with a slight tilt, a beat after the funny moment; let held captions wiggle gently, and punch in on the footage with a little handheld shake on each gag.",
+      "use": "Vlogs, pet and reaction videos, interviews, comedy edits and short-form social",
+      "source": {
+        "id": "mgstyles",
+        "author": "Vincentwei1021",
+        "name": "Vincentwei1021 · 15 Motion Design Styles",
+        "project": "15 Motion Design Styles (mg-styles-15)",
+        "description": "An MIT-licensed set of fifteen 10-second motion-design films, one style each, with every picture and sound written as code by Claude Opus 5.5 and published with its style notes, full prompt and complete source.",
+        "url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/18-hanazi.md",
+        "authorUrl": "https://github.com/Vincentwei1021"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Variety-show captions” for [YOUR TOPIC OR BRAND].\n\nVisual direction: Footage (a pet or vlog clip) with chunky rounded captions built in layers (gradient fill, thick white stroke, coloured outer stroke and drop shadow) in hot pink, yellow and cyan, plus hand-drawn extras: a burst frame with speed lines, sweat drops, sparkles, bouncing question marks, a small whispered aside and a stamp.\nMotion: Pop each caption in from 0 to 1.15 to 1 in about 8 frames, letter by letter on a 2-frame stagger with a slight tilt, a beat after the funny moment; let held captions wiggle gently, and punch in on the footage with a little handheld shake on each gag.\nBest suited to: Vlogs, pet and reaction videos, interviews, comedy edits and short-form social.\n\nReference credit: Vincentwei1021 · 15 Motion Design Styles\nOriginal reference: https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/18-hanazi.md\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "chalkboard",
+      "index": 97,
+      "added": "2026-12-11",
+      "title": "Chalkboard lesson",
+      "category": "Illustration",
+      "description": "A lesson written on a slate chalkboard, stroke by stroke.",
+      "look": "A dark green-black slate carrying the ghosts of erased lessons, soft white chalk with yellow, blue and pink accents, side-of-the-chalk fills broken by the board’s tooth, chalk dust either side of each stroke, and hand-printed labels and arrows.",
+      "motion": "Work the way a teacher does: sweep an eraser across so only ghosts remain, write the title and underline it twice, draw each part of the diagram with its fill scumbled drag by drag and its outline grown along the stroke, write each label as its part is finished, and dot in the small extras last. Nothing fades in; every mark is made.",
+      "use": "Explainers, how-it-works pieces, pricing and process breakdowns, and lessons",
+      "source": {
+        "id": "anidoodle",
+        "author": "Alex Greenshpun",
+        "name": "Alex Greenshpun · anidoodle",
+        "project": "anidoodle",
+        "description": "An Apache-2.0 agent skill that draws illustrations, drawing timelapses, films and interactive web art in code, in 32 hand-made styles, so every render comes out identical.",
+        "url": "https://github.com/alexgreensh/anidoodle",
+        "authorUrl": "https://github.com/alexgreensh"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Chalkboard lesson” for [YOUR TOPIC OR BRAND].\n\nVisual direction: A dark green-black slate carrying the ghosts of erased lessons, soft white chalk with yellow, blue and pink accents, side-of-the-chalk fills broken by the board’s tooth, chalk dust either side of each stroke, and hand-printed labels and arrows.\nMotion: Work the way a teacher does: sweep an eraser across so only ghosts remain, write the title and underline it twice, draw each part of the diagram with its fill scumbled drag by drag and its outline grown along the stroke, write each label as its part is finished, and dot in the small extras last. Nothing fades in; every mark is made.\nBest suited to: Explainers, how-it-works pieces, pricing and process breakdowns, and lessons.\n\nReference credit: Alex Greenshpun · anidoodle\nOriginal reference: https://github.com/alexgreensh/anidoodle\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "line-engraving",
+      "index": 98,
+      "added": "2026-12-11",
+      "title": "Single-line engraving",
+      "category": "Illustration",
+      "description": "The whole picture is one unbroken spiral line that swells to make the tone.",
+      "look": "One engraved line in dark ink on cream paper, spiralling out from the centre, swelling where the picture should print dark and thinning to a hair where it should be light, so a moon, a face or an object appears from a single stroke, like old copperplate and banknote engraving.",
+      "motion": "Start on bare paper, send the line out from the exact centre and wind it outward while the camera, opening close on the tip, pulls back in step so the picture assembles around it; land on the whole plate as the last turns fill the corners, then hold.",
+      "use": "Posters, covers, portraits, premium and editorial brands, and founder stories",
+      "source": {
+        "id": "anidoodle",
+        "author": "Alex Greenshpun",
+        "name": "Alex Greenshpun · anidoodle",
+        "project": "anidoodle",
+        "description": "An Apache-2.0 agent skill that draws illustrations, drawing timelapses, films and interactive web art in code, in 32 hand-made styles, so every render comes out identical.",
+        "url": "https://github.com/alexgreensh/anidoodle",
+        "authorUrl": "https://github.com/alexgreensh"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Single-line engraving” for [YOUR TOPIC OR BRAND].\n\nVisual direction: One engraved line in dark ink on cream paper, spiralling out from the centre, swelling where the picture should print dark and thinning to a hair where it should be light, so a moon, a face or an object appears from a single stroke, like old copperplate and banknote engraving.\nMotion: Start on bare paper, send the line out from the exact centre and wind it outward while the camera, opening close on the tip, pulls back in step so the picture assembles around it; land on the whole plate as the last turns fill the corners, then hold.\nBest suited to: Posters, covers, portraits, premium and editorial brands, and founder stories.\n\nReference credit: Alex Greenshpun · anidoodle\nOriginal reference: https://github.com/alexgreensh/anidoodle\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "form-mascot",
+      "index": 99,
+      "added": "2026-12-11",
+      "title": "Form-watching mascot",
+      "category": "Interface",
+      "description": "A hand-drawn mascot beside a sign-up form watches you type.",
+      "look": "A plain web form (email, password with a Show toggle, and a button) beside a small character drawn in soft pencil line and light watercolour washes on a cream page.",
+      "motion": "The character follows the caret and nods at each keystroke, covers its eyes with both hands when the password field is focused, is caught peeking when Show is pressed, shakes its head at a bad submit and cheers on success. Springs land with one faint overshoot, and reduced motion gets a still path.",
+      "use": "Sign-up and login pages, onboarding, landing-page heroes and interactive brand mascots",
+      "source": {
+        "id": "anidoodle",
+        "author": "Alex Greenshpun",
+        "name": "Alex Greenshpun · anidoodle",
+        "project": "anidoodle",
+        "description": "An Apache-2.0 agent skill that draws illustrations, drawing timelapses, films and interactive web art in code, in 32 hand-made styles, so every render comes out identical.",
+        "url": "https://github.com/alexgreensh/anidoodle",
+        "authorUrl": "https://github.com/alexgreensh"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Form-watching mascot” for [YOUR TOPIC OR BRAND].\n\nVisual direction: A plain web form (email, password with a Show toggle, and a button) beside a small character drawn in soft pencil line and light watercolour washes on a cream page.\nMotion: The character follows the caret and nods at each keystroke, covers its eyes with both hands when the password field is focused, is caught peeking when Show is pressed, shakes its head at a bad submit and cheers on success. Springs land with one faint overshoot, and reduced motion gets a still path.\nBest suited to: Sign-up and login pages, onboarding, landing-page heroes and interactive brand mascots.\n\nReference credit: Alex Greenshpun · anidoodle\nOriginal reference: https://github.com/alexgreensh/anidoodle\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "sakuga-ui",
+      "index": 100,
+      "added": "2026-12-11",
+      "title": "Anime impact controls",
+      "category": "Interface",
+      "description": "Plain UI controls that react to every click like a hit in an anime.",
+      "look": "Ordinary controls on white (a button, toggle, checkbox, slider) with two-tone drawn effects in white and lavender with a violet line and pink accents: an impact starburst, puffy smoke clouds, speed lines, crystal chips and brushed katakana sound words such as ドン!",
+      "motion": "At rest nothing moves. On press the control squashes flat; on release it overshoots on a spring, flashes inverted for one frame, an impact burst goes off behind it, smoke rolls off the corners and a sound word lands. A toggle knob smears across and splashes at the end. Reduced motion turns the effects off and keeps the springs. For a web page, install the real components from the reference with the shadcn CLI instead of redrawing the effects.",
+      "use": "Playful product UI, creator and game apps, onboarding moments and UI showcase reels",
+      "source": {
+        "id": "sakugavfx",
+        "author": "Justin Finkelman",
+        "name": "Justin Finkelman · Sakuga VFX",
+        "project": "Sakuga VFX",
+        "description": "MIT-licensed single-file web components: thirty-one ordinary UI controls that squash on springs and throw drawn anime effects (impact bursts, smoke puffs, speed lines) and brushed katakana sound words when used.",
+        "url": "https://github.com/finktheartist/sakuga-vfx",
+        "authorUrl": "https://github.com/finktheartist"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Anime impact controls” for [YOUR TOPIC OR BRAND].\n\nVisual direction: Ordinary controls on white (a button, toggle, checkbox, slider) with two-tone drawn effects in white and lavender with a violet line and pink accents: an impact starburst, puffy smoke clouds, speed lines, crystal chips and brushed katakana sound words such as ドン!\nMotion: At rest nothing moves. On press the control squashes flat; on release it overshoots on a spring, flashes inverted for one frame, an impact burst goes off behind it, smoke rolls off the corners and a sound word lands. A toggle knob smears across and splashes at the end. Reduced motion turns the effects off and keeps the springs. For a web page, install the real components from the reference with the shadcn CLI instead of redrawing the effects.\nBest suited to: Playful product UI, creator and game apps, onboarding moments and UI showcase reels.\n\nReference credit: Justin Finkelman · Sakuga VFX\nOriginal reference: https://github.com/finktheartist/sakuga-vfx\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "ink-walkers",
+      "index": 101,
+      "added": "2026-12-11",
+      "title": "Ink-line walkers",
+      "category": "Illustration",
+      "description": "Hand-inked figures walk through a line-art street from day to night.",
+      "look": "Black pen line on warm paper: simple figures whose limbs are two open strokes around the curve of the joint, a street of plain buildings, lamp posts and small details (a cat, birds, a canal), with a palette that tints from midday to dusk to night as windows light up.",
+      "motion": "Walk the figures across with feet that stay planted on a proper walk cycle, add secondary motion on springs and pendulums (a swinging briefcase, a scarf in the wind), let a figure react when clicked (tipping his hat), and move the light slowly from day to night.",
+      "use": "Website heroes, ambient loops, story scenes, brand illustrations and calm explainers",
+      "source": {
+        "id": "lineart",
+        "author": "JDhruv14",
+        "name": "JDhruv14 · line-art-animation",
+        "project": "line-art-animation",
+        "description": "An MIT-licensed agent skill and TypeScript library for animated line-art SVG: hand-inked figures that walk, ride and react to the pointer, in scenes that run from day to night.",
+        "url": "https://github.com/JDhruv14/line-art-animation",
+        "authorUrl": "https://github.com/JDhruv14"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Ink-line walkers” for [YOUR TOPIC OR BRAND].\n\nVisual direction: Black pen line on warm paper: simple figures whose limbs are two open strokes around the curve of the joint, a street of plain buildings, lamp posts and small details (a cat, birds, a canal), with a palette that tints from midday to dusk to night as windows light up.\nMotion: Walk the figures across with feet that stay planted on a proper walk cycle, add secondary motion on springs and pendulums (a swinging briefcase, a scarf in the wind), let a figure react when clicked (tipping his hat), and move the light slowly from day to night.\nBest suited to: Website heroes, ambient loops, story scenes, brand illustrations and calm explainers.\n\nReference credit: JDhruv14 · line-art-animation\nOriginal reference: https://github.com/JDhruv14/line-art-animation\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "fluid-ink",
+      "index": 102,
+      "added": "2026-12-11",
+      "title": "Ink and smoke fluid",
+      "category": "Abstract",
+      "description": "Coloured dye swirls through a real fluid, curling like ink and smoke.",
+      "look": "Bright saturated dye shifting through the hues on black, with soft relief shading on the fluid, curling vortices, a bloom glow on the brightest parts and faint sun rays streaming out of them.",
+      "motion": "Splat bursts of colour and force into a simulated fluid so they push, swirl and curl into each other, slowly fade and keep drifting. For a loop, fire the splats from seeded points on a fixed timeline; for a page, let the pointer stir it.",
+      "use": "Music visuals, abstract openers, backgrounds, interactive hero sections and transitions",
+      "source": {
+        "id": "webglfluid",
+        "author": "Pavel Dobryakov",
+        "name": "Pavel Dobryakov · WebGL Fluid Simulation",
+        "project": "WebGL Fluid Simulation",
+        "description": "An MIT-licensed real-time GPU fluid simulation in the browser: drag to stir coloured dye that swirls and curls, with shading, bloom and sun rays.",
+        "url": "https://github.com/PavelDoGreat/WebGL-Fluid-Simulation",
+        "authorUrl": "https://github.com/PavelDoGreat"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Ink and smoke fluid” for [YOUR TOPIC OR BRAND].\n\nVisual direction: Bright saturated dye shifting through the hues on black, with soft relief shading on the fluid, curling vortices, a bloom glow on the brightest parts and faint sun rays streaming out of them.\nMotion: Splat bursts of colour and force into a simulated fluid so they push, swirl and curl into each other, slowly fade and keep drifting. For a loop, fire the splats from seeded points on a fixed timeline; for a page, let the pointer stir it.\nBest suited to: Music visuals, abstract openers, backgrounds, interactive hero sections and transitions.\n\nReference credit: Pavel Dobryakov · WebGL Fluid Simulation\nOriginal reference: https://github.com/PavelDoGreat/WebGL-Fluid-Simulation\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "launch-cut",
+      "index": 103,
+      "added": "2026-12-11",
+      "title": "Trailer-style launch film",
+      "category": "Editorial",
+      "description": "A launch film where every cut carries what you are watching into the next shot.",
+      "look": "One designed world with a consistent palette and type system: the real product interface (an input bar, cards, a window, a terminal) shown clean, big kinetic type as its own event, and a closing logo lockup, with no cards or panels that are not real interface.",
+      "motion": "Change beat every 0.8–2.2 seconds and keep everything moving on long smooth curves: a request types into an input bar at a human pace, the bar becomes the playhead running over the scenes, the camera dives into a tile whose inside is the next shot, words cut on with the beat, and the bar rises into the logo at the end. Nothing stops dead and no cut looks like a slide change.",
+      "use": "Product launch films, feature and update videos, teasers and social clips for apps and developer tools",
+      "source": {
+        "id": "cinetic",
+        "author": "Leonxlnx",
+        "name": "Leonxlnx · cinetic",
+        "project": "cinetic",
+        "description": "An MIT-licensed agent skill that has a coding agent direct short launch films, update videos and teasers in Remotion, with a director’s method, a 192-piece motion library and tools that check pace and motion.",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "authorUrl": "https://github.com/Leonxlnx"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Trailer-style launch film” for [YOUR TOPIC OR BRAND].\n\nVisual direction: One designed world with a consistent palette and type system: the real product interface (an input bar, cards, a window, a terminal) shown clean, big kinetic type as its own event, and a closing logo lockup, with no cards or panels that are not real interface.\nMotion: Change beat every 0.8–2.2 seconds and keep everything moving on long smooth curves: a request types into an input bar at a human pace, the bar becomes the playhead running over the scenes, the camera dives into a tile whose inside is the next shot, words cut on with the beat, and the bar rises into the logo at the end. Nothing stops dead and no cut looks like a slide change.\nBest suited to: Product launch films, feature and update videos, teasers and social clips for apps and developer tools.\n\nReference credit: Leonxlnx · cinetic\nOriginal reference: https://github.com/Leonxlnx/cinetic\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
     }
   ]
 }
