@@ -1,5 +1,7 @@
 import { ultraShapes } from './scenes-ultra.js';
 import { scoutShapes } from './scenes-scout.js';
+import { mgShapes } from './scenes-mg.js';
+import { ossShapes } from './scenes-oss.js';
 import { newChecker, sorter, SORTS } from './freshness.js';
 import { createCommunity, compact } from './community.js';
 const $ = (selector, root = document) => root.querySelector(selector);
@@ -57,7 +59,9 @@ const shapes = {
  flow: '<div class="flow-lines"></div><b class="flow-type">FLOW</b><span class="micro bottom-left">GENERATIVE / 01</span>',
  watercolor: '<div class="wash w1"></div><div class="wash w2"></div><div class="wash w3"></div><b class="wash-type">a softer<br>kind of story.</b>',
  ...ultraShapes,
- ...scoutShapes
+ ...scoutShapes,
+ ...mgShapes,
+ ...ossShapes
 };
 let isNew = () => false, sortMode = 'recommended';
 const community = createCommunity({ onChange: id => refreshCounts(id), onNotice: message => showToast(message) });
