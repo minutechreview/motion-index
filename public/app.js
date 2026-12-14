@@ -2,6 +2,7 @@ import { ultraShapes } from './scenes-ultra.js';
 import { scoutShapes } from './scenes-scout.js';
 import { mgShapes } from './scenes-mg.js';
 import { ossShapes } from './scenes-oss.js';
+import { scout2Shapes } from './scenes-scout2.js';
 import { newChecker, sorter, SORTS } from './freshness.js';
 import { createCommunity, compact } from './community.js';
 const $ = (selector, root = document) => root.querySelector(selector);
@@ -61,7 +62,8 @@ const shapes = {
  ...ultraShapes,
  ...scoutShapes,
  ...mgShapes,
- ...ossShapes
+ ...ossShapes,
+ ...scout2Shapes
 };
 let isNew = () => false, sortMode = 'recommended';
 const community = createCommunity({ onChange: id => refreshCounts(id), onNotice: message => showToast(message) });
