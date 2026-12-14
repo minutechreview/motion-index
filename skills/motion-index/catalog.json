@@ -238,6 +238,33 @@
       "authorUrl": "https://github.com/Leonxlnx"
     },
     {
+      "id": "banana3poster",
+      "author": "akula_lin (maobao-ai)",
+      "name": "akula_lin · banana3-3d-poster",
+      "project": "banana3-3d-poster",
+      "description": "An MIT-licensed agent skill that turns one flat product photo or portrait into a 3D typography motion poster: it splits the picture into see-through depth layers, writes selling-point copy for it and animates the layers in real 3D with HyperFrames.",
+      "url": "https://github.com/maobao-ai/banana3-3d-poster",
+      "authorUrl": "https://github.com/maobao-ai"
+    },
+    {
+      "id": "vecto",
+      "author": "Aydin Yanik",
+      "name": "Aydin Yanik · Vecto",
+      "project": "Vecto",
+      "description": "A free GPL-3.0 design and motion app for Windows and Linux where every shape, modifier, clone and keyframe stays editable: Cloners repeat artwork across a layout and Fields (gradients, falloffs, noise) drive any property across the canvas.",
+      "url": "https://github.com/aydinyanik/vecto",
+      "authorUrl": "https://github.com/aydinyanik"
+    },
+    {
+      "id": "qrart",
+      "author": "Sagar Kewat (sagarithm)",
+      "name": "Sagar Kewat · QRArt",
+      "project": "QRArt",
+      "description": "An MIT-licensed browser studio that turns a picture into a scannable halftone QR code: Level-H error correction, small dots over the artwork, crisp corner eyes, a subject mask that keeps a face or logo clear, and a live scan check.",
+      "url": "https://github.com/sagarithm/qrart",
+      "authorUrl": "https://github.com/sagarithm"
+    },
+    {
       "id": "futurepedia",
       "author": "Futurepedia",
       "name": "Futurepedia · 3D Style Atlas",
@@ -2455,6 +2482,69 @@
         "authorUrl": "https://github.com/Leonxlnx"
       },
       "prompt": "Create an original motion-graphics piece inspired by “Trailer-style launch film” for [YOUR TOPIC OR BRAND].\n\nVisual direction: One designed world with a consistent palette and type system: the real product interface (an input bar, cards, a window, a terminal) shown clean, big kinetic type as its own event, and a closing logo lockup, with no cards or panels that are not real interface.\nMotion: Change beat every 0.8–2.2 seconds and keep everything moving on long smooth curves: a request types into an input bar at a human pace, the bar becomes the playhead running over the scenes, the camera dives into a tile whose inside is the next shot, words cut on with the beat, and the bar rises into the logo at the end. Nothing stops dead and no cut looks like a slide change.\nBest suited to: Product launch films, feature and update videos, teasers and social clips for apps and developer tools.\n\nReference credit: Leonxlnx · cinetic\nOriginal reference: https://github.com/Leonxlnx/cinetic\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "spatial-poster",
+      "index": 104,
+      "added": "2026-12-14",
+      "title": "3D type poster",
+      "category": "Editorial",
+      "description": "A flat product photo turned into a 3D poster, with big type tucked behind the product.",
+      "look": "One product photo or portrait split into see-through depth layers (background, a back headline, the product, front copy) on a dark or soft-grey studio stage. A huge headline sits behind the product, so the product overlaps it a little but it stays easy to read; short selling-point lines, a small spec tag, a pill button and a slogan sit in front, in two or three fonts, with an accent colour picked from the product.",
+      "motion": "The two halves of the headline slide in from opposite sides and meet, then the smaller copy rises in on a short stagger and a soft shadow appears under the product. The camera sweeps slowly left and right so each layer slides by its depth. To finish, the layers fan apart in depth like glass plates with thin bright edges while the poster turns to a side angle, then they close back into a flat poster. Never morph or redraw the photo; only move the layers.",
+      "use": "Product ads, e-commerce hero videos, launch posters and magazine-style covers for social posts",
+      "source": {
+        "id": "banana3poster",
+        "author": "akula_lin (maobao-ai)",
+        "name": "akula_lin · banana3-3d-poster",
+        "project": "banana3-3d-poster",
+        "description": "An MIT-licensed agent skill that turns one flat product photo or portrait into a 3D typography motion poster: it splits the picture into see-through depth layers, writes selling-point copy for it and animates the layers in real 3D with HyperFrames.",
+        "url": "https://github.com/maobao-ai/banana3-3d-poster",
+        "authorUrl": "https://github.com/maobao-ai"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “3D type poster” for [YOUR TOPIC OR BRAND].\n\nVisual direction: One product photo or portrait split into see-through depth layers (background, a back headline, the product, front copy) on a dark or soft-grey studio stage. A huge headline sits behind the product, so the product overlaps it a little but it stays easy to read; short selling-point lines, a small spec tag, a pill button and a slogan sit in front, in two or three fonts, with an accent colour picked from the product.\nMotion: The two halves of the headline slide in from opposite sides and meet, then the smaller copy rises in on a short stagger and a soft shadow appears under the product. The camera sweeps slowly left and right so each layer slides by its depth. To finish, the layers fan apart in depth like glass plates with thin bright edges while the poster turns to a side angle, then they close back into a flat poster. Never morph or redraw the photo; only move the layers.\nBest suited to: Product ads, e-commerce hero videos, launch posters and magazine-style covers for social posts.\n\nReference credit: akula_lin · banana3-3d-poster\nOriginal reference: https://github.com/maobao-ai/banana3-3d-poster\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "field-cloner",
+      "index": 105,
+      "added": "2026-12-14",
+      "title": "Field-driven clone grid",
+      "category": "Abstract",
+      "description": "A grid of copied shapes that grow, turn and change colour as an invisible field moves over them.",
+      "look": "Flat vector shapes (dots, rounded squares, small icons or letters) repeated in a neat grid on a light artboard, in ink black with one or two bright accent colours. You can show the field as a thin dashed circle and add small pill labels that name the setup, like an app interface.",
+      "motion": "Keep the grid still and move only the field: a soft circle of influence glides around the canvas on smooth curves and slowly changes size. Each copy reads how close it is to the field: near copies grow, turn, lose their rounded corners and take the accent colour, while far copies shrink back to small dots. The change should travel like one smooth ripple, not shapes moving one by one.",
+      "use": "Brand backgrounds, title cards, loading screens, tech explainers and logo reveals",
+      "source": {
+        "id": "vecto",
+        "author": "Aydin Yanik",
+        "name": "Aydin Yanik · Vecto",
+        "project": "Vecto",
+        "description": "A free GPL-3.0 design and motion app for Windows and Linux where every shape, modifier, clone and keyframe stays editable: Cloners repeat artwork across a layout and Fields (gradients, falloffs, noise) drive any property across the canvas.",
+        "url": "https://github.com/aydinyanik/vecto",
+        "authorUrl": "https://github.com/aydinyanik"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Field-driven clone grid” for [YOUR TOPIC OR BRAND].\n\nVisual direction: Flat vector shapes (dots, rounded squares, small icons or letters) repeated in a neat grid on a light artboard, in ink black with one or two bright accent colours. You can show the field as a thin dashed circle and add small pill labels that name the setup, like an app interface.\nMotion: Keep the grid still and move only the field: a soft circle of influence glides around the canvas on smooth curves and slowly changes size. Each copy reads how close it is to the field: near copies grow, turn, lose their rounded corners and take the accent colour, while far copies shrink back to small dots. The change should travel like one smooth ripple, not shapes moving one by one.\nBest suited to: Brand backgrounds, title cards, loading screens, tech explainers and logo reveals.\n\nReference credit: Aydin Yanik · Vecto\nOriginal reference: https://github.com/aydinyanik/vecto\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
+    },
+    {
+      "id": "halftone-qr",
+      "index": 106,
+      "added": "2026-12-14",
+      "title": "Halftone QR art",
+      "category": "Illustration",
+      "description": "A picture made of small QR dots that still scans as a working QR code.",
+      "look": "A real QR code with high error correction (Level H) drawn as small round or square dots over a colourful picture or portrait, so the picture shows between the dots. The three corner eyes, the small alignment eye and the timing lines stay solid and crisp; dark dots are ink, light dots are white, and the dots over the main subject (a face or logo inside a soft oval) are lighter so it stays clear. A white rounded card or a stamp-style edge frames it.",
+      "motion": "Show the picture first, then let the dot layer spread out from the centre until the whole code is there. The corner eyes pop in one after another with a small overshoot, the dots over the subject fade lighter so the face comes through, and a glowing scan line sweeps down before a small scans badge pops in. Hold the finished code long enough for a phone to scan it.",
+      "use": "Posters, packaging, business cards, event signs, menus and social posts that need a QR code that looks like art",
+      "source": {
+        "id": "qrart",
+        "author": "Sagar Kewat (sagarithm)",
+        "name": "Sagar Kewat · QRArt",
+        "project": "QRArt",
+        "description": "An MIT-licensed browser studio that turns a picture into a scannable halftone QR code: Level-H error correction, small dots over the artwork, crisp corner eyes, a subject mask that keeps a face or logo clear, and a live scan check.",
+        "url": "https://github.com/sagarithm/qrart",
+        "authorUrl": "https://github.com/sagarithm"
+      },
+      "prompt": "Create an original motion-graphics piece inspired by “Halftone QR art” for [YOUR TOPIC OR BRAND].\n\nVisual direction: A real QR code with high error correction (Level H) drawn as small round or square dots over a colourful picture or portrait, so the picture shows between the dots. The three corner eyes, the small alignment eye and the timing lines stay solid and crisp; dark dots are ink, light dots are white, and the dots over the main subject (a face or logo inside a soft oval) are lighter so it stays clear. A white rounded card or a stamp-style edge frames it.\nMotion: Show the picture first, then let the dot layer spread out from the centre until the whole code is there. The corner eyes pop in one after another with a small overshoot, the dots over the subject fade lighter so the face comes through, and a glowing scan line sweeps down before a small scans badge pops in. Hold the finished code long enough for a phone to scan it.\nBest suited to: Posters, packaging, business cards, event signs, menus and social posts that need a QR code that looks like art.\n\nReference credit: Sagar Kewat · QRArt\nOriginal reference: https://github.com/sagarithm/qrart\n\nMake a 6–8 second seamless loop unless the project calls for another duration. Use editable, deterministic animation (CSS/SVG, Canvas, Remotion, or the project's existing motion stack). Keep text legible, define a clear hierarchy, and avoid gratuitous particles, camera shake, lens flares, or generic transitions. Respect reduced-motion settings for web use. Show a working preview, explain how to change the text and colors, and credit the source of inspiration without copying its assets."
     }
   ]
 }
